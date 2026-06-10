@@ -361,7 +361,7 @@ jobs:
 
       - name: Run Claude Code
         id: claude
-        uses: anthropics/claude-code-action@v1.0.23
+        uses: anthropics/claude-code-action@v1.0.74
         env:
           DB_HOST: localhost
           DB_PORT: 5432
